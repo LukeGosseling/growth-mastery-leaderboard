@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-09-07T14:18:29.375381Z",
+  "lastUpdated": "2026-09-16T12:38:56.204677Z",
   "members": [
     {
       "id": 1,
       "username": "Comecou",
       "handle": "@comecou",
       "avatar": "avatars/comecou.jpg",
-      "followers": 6998403,
-      "previousFollowers": 7008187,
+      "followers": 6981929,
+      "previousFollowers": 6998403,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -22,14 +22,14 @@
       "username": "Opus Reality",
       "handle": "@opusreality",
       "avatar": "avatars/opusreality.jpg",
-      "followers": 979585,
-      "previousFollowers": 981724,
+      "followers": 981975,
+      "previousFollowers": 979585,
       "joinedDate": "2026-04-11",
-      "streak": 0,
+      "streak": 1,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -38,14 +38,14 @@
       "username": "Yoga Daily Practice",
       "handle": "@yogadailypractice",
       "avatar": "avatars/yogadailypractice.jpg",
-      "followers": 2933867,
-      "previousFollowers": 2914467,
+      "followers": 2956918,
+      "previousFollowers": 2933867,
       "joinedDate": "2026-04-11",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Health"
     },
@@ -70,14 +70,14 @@
       "username": "Wifi Aesthetics",
       "handle": "@wifiaesthetics",
       "avatar": "avatars/wifiaesthetics.jpg",
-      "followers": 1309089,
-      "previousFollowers": 1311036,
+      "followers": 1306372,
+      "previousFollowers": 1309089,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Lifestyle"
     },
@@ -86,14 +86,14 @@
       "username": "Women Empowerment | Motivation | Success",
       "handle": "@femalevalues",
       "avatar": "avatars/femalevalues.jpg",
-      "followers": 337729,
-      "previousFollowers": 337539,
+      "followers": 337300,
+      "previousFollowers": 337729,
       "joinedDate": "2026-04-11",
-      "streak": 4,
+      "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -118,14 +118,14 @@
       "username": "Brandify - Branding & Marketing",
       "handle": "@brandify.ideas",
       "avatar": "avatars/brandify.ideas.jpg",
-      "followers": 499505,
-      "previousFollowers": 499805,
+      "followers": 498576,
+      "previousFollowers": 499505,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -134,14 +134,14 @@
       "username": "MOTIVATION | MINDSET | SUCCESS",
       "handle": "@inspi",
       "avatar": "avatars/inspi.jpg",
-      "followers": 858386,
-      "previousFollowers": 843190,
+      "followers": 885600,
+      "previousFollowers": 858386,
       "joinedDate": "2026-04-11",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -166,14 +166,14 @@
       "username": "Wealth | Entrepreneur | Mindset",
       "handle": "@alignfortunes",
       "avatar": "avatars/alignfortunes.jpg",
-      "followers": 169381,
-      "previousFollowers": 167975,
+      "followers": 171239,
+      "previousFollowers": 169381,
       "joinedDate": "2026-04-11",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -182,10 +182,10 @@
       "username": "Entrepreneur.Circle",
       "handle": "@entrepreneur.circle",
       "avatar": "avatars/entrepreneur.circle.jpg",
-      "followers": 80362,
-      "previousFollowers": 80276,
+      "followers": 80353,
+      "previousFollowers": 80362,
       "joinedDate": "2026-04-11",
-      "streak": 1,
+      "streak": 0,
       "badges": [
         "1k_club",
         "10k_club"
@@ -197,14 +197,14 @@
       "username": "Motivify\u2122 | Motivation | Mindset",
       "handle": "@bymotivify",
       "avatar": "avatars/bymotivify.jpg",
-      "followers": 654692,
-      "previousFollowers": 655475,
+      "followers": 653052,
+      "previousFollowers": 654692,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -213,14 +213,14 @@
       "username": "Inspiration | Beziehung | Positivit\u00e4t",
       "handle": "@daserfolgskraftwerk",
       "avatar": "avatars/daserfolgskraftwerk.jpg",
-      "followers": 221032,
-      "previousFollowers": 218997,
+      "followers": 226143,
+      "previousFollowers": 221032,
       "joinedDate": "2026-04-11",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -229,14 +229,14 @@
       "username": "BUSINESS | MOTIVATION | DISCIPLINE",
       "handle": "@moneyciety",
       "avatar": "avatars/moneyciety.jpg",
-      "followers": 391809,
-      "previousFollowers": 392615,
+      "followers": 390416,
+      "previousFollowers": 391809,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -245,14 +245,14 @@
       "username": "Zitate \u2022 Philosophie \u2022 Weisheit",
       "handle": "@regnummentis",
       "avatar": "avatars/regnummentis.jpg",
-      "followers": 175756,
-      "previousFollowers": 167942,
+      "followers": 184398,
+      "previousFollowers": 175756,
       "joinedDate": "2026-04-11",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -261,14 +261,14 @@
       "username": "Aroundvalue\u2122",
       "handle": "@aroundvalue",
       "avatar": "avatars/aroundvalue.jpg",
-      "followers": 454871,
-      "previousFollowers": 455545,
+      "followers": 452931,
+      "previousFollowers": 454871,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -277,14 +277,14 @@
       "username": "Female Empowerment | Business I Mindset",
       "handle": "@femalehustleclub",
       "avatar": "avatars/femalehustleclub.jpg",
-      "followers": 554457,
-      "previousFollowers": 554962,
+      "followers": 553322,
+      "previousFollowers": 554457,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -309,14 +309,14 @@
       "username": "Because We're Females",
       "handle": "@causewerefemales",
       "avatar": "avatars/causewerefemales.jpg",
-      "followers": 562928,
-      "previousFollowers": 563309,
+      "followers": 562125,
+      "previousFollowers": 562928,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -325,14 +325,14 @@
       "username": "elitesmindsetz",
       "handle": "@elitesmindsetz",
       "avatar": "avatars/elitesmindsetz.jpg",
-      "followers": 116141,
-      "previousFollowers": 116118,
+      "followers": 115945,
+      "previousFollowers": 116141,
       "joinedDate": "2026-04-11",
-      "streak": 4,
+      "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -341,14 +341,14 @@
       "username": "Confidently Chick\u00ae | Women's Success",
       "handle": "@confidentlychick",
       "avatar": "avatars/confidentlychick.jpg",
-      "followers": 136298,
-      "previousFollowers": 136409,
+      "followers": 136161,
+      "previousFollowers": 136298,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -373,14 +373,14 @@
       "username": "Motivation \ud83d\ude80 Success \ud83d\udc8e Money \ud83d\udcb0",
       "handle": "@multimillionaire_mind",
       "avatar": "avatars/multimillionaire_mind.jpg",
-      "followers": 424792,
-      "previousFollowers": 424578,
+      "followers": 424179,
+      "previousFollowers": 424792,
       "joinedDate": "2026-04-11",
-      "streak": 3,
+      "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -389,14 +389,14 @@
       "username": "BYPR.",
       "handle": "@bypreneurs",
       "avatar": "avatars/bypreneurs.jpg",
-      "followers": 540256,
-      "previousFollowers": 541145,
+      "followers": 538140,
+      "previousFollowers": 540256,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -405,14 +405,14 @@
       "username": "Harry Words",
       "handle": "@words.of.harry",
       "avatar": "avatars/words.of.harry.jpg",
-      "followers": 289688,
-      "previousFollowers": 289841,
+      "followers": 289187,
+      "previousFollowers": 289688,
       "joinedDate": "2026-04-11",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -421,10 +421,10 @@
       "username": "Entrepreneurship | Business | Wealth",
       "handle": "@capitalpaths",
       "avatar": "avatars/capitalpaths.jpg",
-      "followers": 90489,
-      "previousFollowers": 86963,
+      "followers": 94653,
+      "previousFollowers": 90489,
       "joinedDate": "2026-04-13",
-      "streak": 4,
+      "streak": 5,
       "badges": [
         "1k_club",
         "10k_club"
@@ -452,15 +452,15 @@
       "username": "Investing I Finance I Wealth",
       "handle": "@goodwithinvesting",
       "avatar": "avatars/goodwithinvesting.jpg",
-      "followers": 378982,
-      "previousFollowers": 370215,
+      "followers": 386035,
+      "previousFollowers": 378982,
       "joinedDate": "2026-08-27",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -469,15 +469,15 @@
       "username": "Health I Wellbeing I Vitality",
       "handle": "@corehealthway",
       "avatar": "avatars/corehealthway.jpg",
-      "followers": 682185,
-      "previousFollowers": 677796,
+      "followers": 688961,
+      "previousFollowers": 682185,
       "joinedDate": "2026-08-27",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Health"
     },
@@ -486,15 +486,15 @@
       "username": "romances",
       "handle": "@romances",
       "avatar": "avatars/romances.jpg",
-      "followers": 656111,
-      "previousFollowers": 636029,
+      "followers": 708485,
+      "previousFollowers": 656111,
       "joinedDate": "2026-08-27",
-      "streak": 3,
+      "streak": 4,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Lifestyle"
     },
@@ -503,15 +503,15 @@
       "username": "HyperTech | Tech News",
       "handle": "@techskills",
       "avatar": "avatars/techskills.jpg",
-      "followers": 1591788,
-      "previousFollowers": 1561376,
+      "followers": 1628388,
+      "previousFollowers": 1591788,
       "joinedDate": "2026-08-27",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -520,15 +520,15 @@
       "username": "HyperTech | Tech News",
       "handle": "@hypertech",
       "avatar": "avatars/hypertech.jpg",
-      "followers": 1316817,
-      "previousFollowers": 1309482,
+      "followers": 1344330,
+      "previousFollowers": 1316817,
       "joinedDate": "2026-08-27",
-      "streak": 4,
+      "streak": 5,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -537,15 +537,15 @@
       "username": "Business | Finance | Wealth",
       "handle": "@businessedgex",
       "avatar": "avatars/businessedgex.jpg",
-      "followers": 624269,
-      "previousFollowers": 624092,
+      "followers": 624483,
+      "previousFollowers": 624269,
       "joinedDate": "2026-08-27",
-      "streak": 2,
+      "streak": 3,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -554,15 +554,15 @@
       "username": "PROJECT MELIORA",
       "handle": "@projectmeliora_",
       "avatar": "avatars/projectmeliora_.jpg",
-      "followers": 468637,
-      "previousFollowers": 469653,
+      "followers": 463628,
+      "previousFollowers": 468637,
       "joinedDate": "2026-08-27",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -571,15 +571,15 @@
       "username": "Vawzen\u2122 | Motivation | Discipline | Wisdom",
       "handle": "@vawzen",
       "avatar": "avatars/vawzen.jpg",
-      "followers": 1604115,
-      "previousFollowers": 1607157,
+      "followers": 1599635,
+      "previousFollowers": 1604115,
       "joinedDate": "2026-08-27",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "General"
     },
@@ -588,14 +588,14 @@
       "username": "Sovereign Success | Solo Leveling | Motivation",
       "handle": "@sovcess",
       "avatar": "avatars/sovcess.jpg",
-      "followers": 38152,
-      "previousFollowers": 35410,
+      "followers": 40801,
+      "previousFollowers": 38152,
       "joinedDate": "2026-08-29",
-      "streak": 4,
+      "streak": 5,
       "badges": [
         "1k_club",
-        "10k_club",
-        "newcomer"
+        "newcomer",
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -604,15 +604,15 @@
       "username": "Elevation Mindset | Anime | Motivation",
       "handle": "@elevation.mindsett",
       "avatar": "avatars/elevation.mindsett.jpg",
-      "followers": 538049,
-      "previousFollowers": 537483,
+      "followers": 537615,
+      "previousFollowers": 538049,
       "joinedDate": "2026-08-29",
-      "streak": 4,
+      "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -621,15 +621,15 @@
       "username": "Teach",
       "handle": "@teach",
       "avatar": "avatars/teach.jpg",
-      "followers": 1451880,
-      "previousFollowers": 1453092,
+      "followers": 1451907,
+      "previousFollowers": 1451880,
       "joinedDate": "2026-08-29",
-      "streak": 0,
+      "streak": 1,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -638,15 +638,15 @@
       "username": "MOTIVATION | MINDSET | SUCCESS",
       "handle": "@projectinspi",
       "avatar": "avatars/projectinspi.jpg",
-      "followers": 491186,
-      "previousFollowers": 491736,
+      "followers": 489050,
+      "previousFollowers": 491186,
       "joinedDate": "2026-08-29",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     },
@@ -655,15 +655,15 @@
       "username": "Motivation | Business",
       "handle": "@createimprovement",
       "avatar": "avatars/createimprovement.jpg",
-      "followers": 291137,
-      "previousFollowers": 291412,
+      "followers": 290542,
+      "previousFollowers": 291137,
       "joinedDate": "2026-08-29",
       "streak": 0,
       "badges": [
+        "100k_club",
         "1k_club",
-        "10k_club",
         "newcomer",
-        "100k_club"
+        "10k_club"
       ],
       "niche": "Motivation"
     }
