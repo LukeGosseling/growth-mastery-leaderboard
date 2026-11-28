@@ -683,6 +683,23 @@
         "newcomer"
       ],
       "niche": "General"
+    },
+    {
+      "id": 62,
+      "username": "Evolving Frontier",
+      "handle": "@evolvingfrontier",
+      "avatar": "avatars/evolvingfrontier.jpg",
+      "followers": 420931,
+      "previousFollowers": 420931,
+      "joinedDate": "2026-11-21",
+      "streak": 0,
+      "badges": [
+        "newcomer",
+        "1k_club",
+        "10k_club",
+        "100k_club"
+      ],
+      "niche": "General"
     }
   ]
 }
